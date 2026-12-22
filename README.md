@@ -473,7 +473,7 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## ProTimer
 
-[ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT); official installers cost $1 once.
+[ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT); official installers are free.
 
 
 ## Fader
